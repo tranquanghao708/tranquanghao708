@@ -74,7 +74,7 @@ Mình chưa đủ giỏi để tạo ra điều gì lớn, nhưng mục tiêu hi
 
 <div align="center">
      
-*Bạn nói 1+1=2, tôi nói 1+1=10. Cả hai thằng đều đúng nhưng cả hai thằng đều sai, tôi ko nhìn một trong hai, tôi nhìn hệ cơ số*
+*Trước mặt chúng ta là những con đường và đích đến cuối cùng là nấm mộ. Chúng ta không còn lựa chọn nào khác*
 
 <div align="right"> 
      
