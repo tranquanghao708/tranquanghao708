@@ -68,16 +68,6 @@ Với lời nhắc "con đường tiến sĩ không dễ dàng gì", nhưng chư
 </table>
 </div>
 
-<br>
-
-<div align="center">
-     
-*Cái chết và quan tài là đích đến trong con đường cuối cùng của chúng ta. Tái sinh lại với thân xác chả biết gì, thì hôm nay học hay làm việc còn ý nghĩa như thế nào ngoài đam mê ra?*
-
-<div align="right"> 
-     
-*(Trần Quang Hào)*
-
 </div>
 
 </div>
