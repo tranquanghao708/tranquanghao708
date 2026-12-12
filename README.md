@@ -15,18 +15,16 @@
   </table>
 </p>
 
-## Về mình
+## Về tôi
 
 <table>
 <tr>
 
 <td width="58%" valign="top">
 
-Mình tên là Hào, thích tìm hiểu xem phần mềm thật sự hoạt động như thế nào ở tầng thấp nhất.
+Tôi là Hào, thích tìm hiểu xem phần mềm thật sự hoạt động như thế nào ở tầng thấp nhất. Phần lớn thời gian dành cho **reverse engineering**, **binary analysis** và **system internals**. Cách học chủ yếu bằng cách thực hành (*learning by doing*). Có thể hiểu, hiện tại tôi chưa đủ giỏi để tạo ra điều gì lớn, nhưng mục tiêu hiện tại là hoàn thành những project nhỏ và tiếp tục tiến bộ từng ngày.
 
-Phần lớn thời gian mình dành cho **reverse engineering**, **binary analysis** và **system internals**. Mình học chủ yếu bằng cách thực hành (*learning by doing*).
-
-Mình chưa đủ giỏi để tạo ra điều gì lớn, nhưng mục tiêu hiện tại là **hoàn thành những project nhỏ và tiếp tục tiến bộ từng ngày**. Đặc biệt, mình rất thích **research (nghiên cứu)** mình thực sự muốn làm một tiến sĩ về kỹ thuật máy tính dưới lớp **phần mềm (software)**, **phần cứng (hardware)** lẫn **an ninh máy tính cấp thấp (cyber security low-level)**, chính vì thế mình luôn đào sâu mọi ngóc ngách của chương học liên quan và luôn đặt câu hỏi vì sao cho mọi thắc mắc mình ko hiểu.
+Với lời nhắc "con đường tiến sĩ không dễ dàng gì", nhưng chưa một bằng chứng nào diễn tả sự bỏ cuộc trong đầu, dù là AI thì cũng thế thôi.
 
 </td>
 
@@ -74,7 +72,7 @@ Mình chưa đủ giỏi để tạo ra điều gì lớn, nhưng mục tiêu hi
 
 <div align="center">
      
-*Trước mặt chúng ta là những con đường và đích đến cuối cùng là nấm mộ. Chúng ta không còn lựa chọn nào khác*
+*Cái chết và quan tài là đích đến trong con đường cuối cùng của chúng ta. Tái sinh lại với thân xác chả biết gì, thì hôm nay học hay làm việc còn ý nghĩa như thế nào ngoài đam mê ra?*
 
 <div align="right"> 
      
